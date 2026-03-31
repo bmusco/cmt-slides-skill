@@ -78,12 +78,12 @@ Use `title` + `body` fields with `|` delimiter:
 **Be creative. No two slides should look the same.**
 
 1. **Default to custom layout.** Structured layouts only when data demands it.
-2. **Every custom slide MUST start with background shape elements** to create visual zones. A `#F3F4F6` rect as sidebar, `#E8F2FC` card behind a stat, `#1a80d7` accent bar, `#0D4A8A` dark hero zone. NEVER plain text on white.
+2. **Every custom slide MUST start with background shape elements** to create visual zones. A `#F3F4F6` rect as sidebar, `#E8F2FC` card behind a stat, `#1a80d7` accent bar. NEVER plain text on white. **Prefer lighter blue `#1a80d7` for single-tone colored zones.** Only use dark blue `#0D4A8A` when a slide specifically needs two contrasting blue tones (e.g., a split layout with a dark hero side and a light content side).
 3. **Image placeholders on 60%+ of slides.** Specific descriptions.
 4. **Max 3-4 bullets per text block.** Headlines are insights: "Claims dropped 22% in 90 days" not "Claims Performance".
 5. **Two-zone composition — FULL 960px WIDTH.** HERO zone + DETAIL zone spanning full width. Never leave half the slide empty.
 6. **Vary compositions.** No two consecutive slides same layout. Mix: hero stat + context, image left + bullets right, colored sidebar + content, diagram + callouts, quote with accent bar.
-7. **CMT Brand**: Blue `#1a80d7` titles/accents, black `#000` body, gray `#9CA3AF` subtle, `#F3F4F6` cards, `#E8F2FC` light blue. Allowed backgrounds: `#FFFFFF`, `#F3F4F6`, `#E8F2FC`, `#1a80d7`, `#0D4A8A`. NEVER dark navy/charcoal. Title on white = blue text directly, NEVER a dark banner bar.
+7. **CMT Brand**: Blue `#1a80d7` titles/accents, black `#000` body, gray `#9CA3AF` subtle, `#F3F4F6` cards, `#E8F2FC` light blue. Allowed backgrounds: `#FFFFFF`, `#F3F4F6`, `#E8F2FC`, `#1a80d7`, `#0D4A8A`. NEVER dark navy/charcoal. Title on white = blue text directly, NEVER a dark banner bar. **`#1a80d7` is the default blue for hero zones, sidebars, and accents. `#0D4A8A` is only for the dark side of two-tone split slides.**
 8. **5-8 slides ideal.** No filler. No title-only slides.
 9. **Footer safe zone:** Bottom 42px reserved. NEVER place content below y=490.
 10. **No political references.**
