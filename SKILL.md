@@ -83,7 +83,9 @@ Use `title` + `body` fields with `|` delimiter:
 4. **Max 3-4 bullets per text block.** Headlines are insights: "Claims dropped 22% in 90 days" not "Claims Performance".
 5. **Two-zone composition — FULL 960px WIDTH.** HERO zone + DETAIL zone spanning full width. Never leave half the slide empty.
 6. **Vary compositions.** No two consecutive slides same layout. Mix: hero stat + context, image left + bullets right, colored sidebar + content, diagram + callouts, quote with accent bar.
-7. **CMT Brand**: Blue `#1a80d7` titles/accents, black `#000` body, gray `#9CA3AF` subtle, `#F3F4F6` cards, `#E8F2FC` light blue. Allowed backgrounds: `#FFFFFF`, `#F3F4F6`, `#E8F2FC`, `#1a80d7`, `#0D4A8A`. NEVER dark navy/charcoal. Title on white = blue text directly, NEVER a dark banner bar. **`#1a80d7` is the default blue for hero zones, sidebars, and accents. `#0D4A8A` is only for the dark side of two-tone split slides.**
+7. **CMT Brand**: Blue `#1a80d7` titles/accents, black `#000` body, gray `#9CA3AF` subtle, `#F3F4F6` cards, `#E8F2FC` light blue. Allowed backgrounds: `#FFFFFF`, `#F3F4F6`, `#E8F2FC`, `#1a80d7`, `#0D4A8A`. NEVER dark navy/charcoal. `#1a80d7` is the default blue for hero zones, sidebars, and accents. `#0D4A8A` is only for the dark side of two-tone split slides.
+   - **BANNED: Full-width title bars.** NEVER put a full-width blue/dark rectangle across the top of a slide as a title bar (x:0, y:0, w:960, h:80-120 with white text). Titles are blue `#1a80d7` TEXT on white background — no colored rectangle behind them. Only `section-blue` is a full-blue slide.
+   - Background shape zones should be VERTICAL (sidebars, left/right splits), not horizontal title bars.
 8. **5-8 slides ideal.** No filler. No title-only slides.
 9. **Footer safe zone:** Bottom 42px reserved. NEVER place content below y=490.
 10. **No political references.**
